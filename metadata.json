@@ -1,0 +1,6 @@
+{
+  "name": "Little World",
+  "description": "A Little World of Memories — 50 unique friendship letters from Azhar, an interactive moonlit 3D world, editable Memory Lane, and a 50-question quiz with score history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
